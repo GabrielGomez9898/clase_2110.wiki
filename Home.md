@@ -8,5 +8,5 @@
 <p>Correo: gomezcgabriel1998@gmail.com</p><hr>
 <h3>Links de repaso</h3>
 <ul>
-<li>Documentacion de comandos SQL: https://doc.4d.com/4Dv15/4D/15/Comandos-SQL.200-2288063.es.html</li>
+<li>Documentación de comandos SQL: https://doc.4d.com/4Dv15/4D/15/Comandos-SQL.200-2288063.es.html</li>
 </ul>
