@@ -9,4 +9,5 @@
 <h3>Links de repaso</h3>
 <ul>
 <li>Documentación de comandos SQL: https://doc.4d.com/4Dv15/4D/15/Comandos-SQL.200-2288063.es.html</li>
+<li>Documentación de comandos SQL: https://www.w3schools.com/sql/sql_alter.asp</li>
 </ul>
