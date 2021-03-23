@@ -11,5 +11,7 @@
 <li>Documentación de comandos SQL: https://doc.4d.com/4Dv15/4D/15/Comandos-SQL.200-2288063.es.html</li>
 <li>Documentación de comandos SQL: https://www.w3schools.com/sql/sql_alter.asp</li>
 <li>Documentación de ejecutar archivos php con XAMPP SQL: https://code.tutsplus.com/es/tutorials/how-to-run-a-php-file--cms-34769</li>
+<li>Documentación de funciones de cadena: https://desarrolloweb.com/articulos/funciones-cadena-sql.html#:~:text=Las%20funciones%20de%20cadena%20trabajan,deben%20encerrar%20entre%20comillas%20simples.&text=Este%20tipo%20de%20funciones%20devuelven%20un%20car%C3%A1cter%20o%20varios%20caracteres.&text=Devuelve%20la%20subcadena%20de%20cad,de%20caracteres%20dados%20por%20n.</li>
+
 
 </ul>
